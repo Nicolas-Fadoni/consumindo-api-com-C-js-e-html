@@ -1,0 +1,41 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio cache/options
+.vs/
+
+# Visual Studio Code cache/options
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+*.sln.iml.user
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build and object folders
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Local History for Visual Studio
+.localhistory/
+
+# Dependencies
+node_modules/
